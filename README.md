@@ -1,4 +1,4 @@
-# RxZeroo
+# RxZero
 
 **Your health information should be private and your treatment history should be enforceable without ever being exposed.**
 
